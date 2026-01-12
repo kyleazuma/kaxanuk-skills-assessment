@@ -5,9 +5,9 @@
 
 ## Overview
 
-This repository contains my solution to the **KaxaNuk Skills Assessment**.
+This repository contains my submission for the **KaxaNuk Skills Assessment Project**.
 
-The project implements a Python-based validation framework to assess the **data quality and integrity** of a large-scale financial dataset containing **6,081 securities**. The objective is to identify **provider errors**, **pipeline assembly failures**, and **legitimate corporate actions**, and to distinguish between them in a structured and interpretable way.
+The project implements a Python-based validation framework to assess the **data quality and integrity** of a financial dataset containing **6,081 securities**. The objective is to identify **provider errors**, **pipeline assembly failures**, and **legitimate corporate actions**, and to distinguish between them in a structured and interpretable way.
 
 ---
 
@@ -43,7 +43,7 @@ The analysis is organized into three conceptual categories:
 - Explicit detection of stock split metadata
 - Differentiation between legitimate corporate events and provider errors
 
-Validation thresholds are chosen based on **market mechanics and reporting conventions**, not arbitrary statistical cutoffs.
+Validation thresholds were selected to reflect clear **market mechanics and regulatory reporting norms** rather than arbitrary statistical cutoffs.
 
 ---
 
