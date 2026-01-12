@@ -9,7 +9,7 @@ This repository contains my submission for the **KaxaNuk Skills Assessment Proje
 
 The project implements a Python-based validation framework to assess the **data quality and integrity** of a financial dataset containing **6,081 securities**. The framework identifies structural pipeline failures and logical content anomalies to distinguish between **provider errors and legitimate corporate events**.
 
-Key results include **186 system-level failures** and **5,993 content-level flags** detected.
+Key results include **186 system-level failures** and **5,993 content-level flags** detected for further analysis and interpretation.
 
 ---
 
