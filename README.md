@@ -1,4 +1,4 @@
-# KaxaNuk Skills Assessment
+# KaxaNuk Skills Assessment Project
 
 **Author:** Kyle Azuma  
 **Date:** 2026-01-11
@@ -7,13 +7,15 @@
 
 This repository contains my submission for the **KaxaNuk Skills Assessment Project**.
 
-The project implements a Python-based validation framework to assess the **data quality and integrity** of a financial dataset containing **6,081 securities**. The objective is to identify **provider errors**, **pipeline assembly failures**, and **legitimate corporate actions**, and to distinguish between them in a structured and interpretable way.
+The project implements a Python-based validation framework to assess the **data quality and integrity** of a financial dataset containing **6,081 securities**. The framework identifies structural pipeline failures and logical content anomalies to distinguish between **provider errors and legitimate corporate events**.
+
+Key results include **186 system-level failures** and **5,993 content-level flags** detected.
 
 ---
 
 ## Scope of Analysis
 
-The framework evaluates two levels of data quality:
+The framework evaluates data quality across two distinct layers:
 
 1. **System-level assembly issues**
    - Captured via a system logger
@@ -67,23 +69,12 @@ A final console summary reports:
 
 ```
 kaxanuk-skills-assessment/
-│
-├── src/
-│ └── kaxanuk_skills_assessment.py
-│
-├── report/
-│ └── Kyle_Azuma_KN_Skills_Assessment.pdf
-│
-├── Input/
-│ ├── Data/
-│ ├── Universe_Information/
-│ └── logger.log
-│
-├── Output/
-│ ├── flagged_issues.csv
-│ ├── logger_summary.csv
-│ └── data_pipeline_issue_summary.png
-│
+├── main.py                # Python validation engine
+├── KN_Assessment_Report.pdf # Analysis & interpretation report
+├── Output/                # Generated audit artifacts
+│   ├── flagged_issues.csv # Categorized content-level flags
+│   ├── logger_summary.csv # Aggregated assembly errors
+│   └── data_pipeline_issue_summary.png # Visual summary of issues by category 
 └── README.md
 ```
 
@@ -92,5 +83,5 @@ kaxanuk-skills-assessment/
 ## Execution
 
 ```
-python src/kaxanuk_skills_assessment.py
+python main.py
 ```
